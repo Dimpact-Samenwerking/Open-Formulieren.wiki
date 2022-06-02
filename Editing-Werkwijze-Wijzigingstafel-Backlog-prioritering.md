@@ -143,111 +143,45 @@ Toegevoegde waarde voor dienstverlening | Geef aan welke waarde de wijziging toe
 
 </html>
 
+## Beoordeling door Wijzigingstafel
+* Alle wijzigingsverzoeken worden door de wijzigingstafel beoordeeld voordat deze uitgezet worden richting de leverancier om een inschatting van de ontwikkelcapaciteit te maken.
+* In sommige gevallen zullen verzoeken ook beoordeeld moeten worden ten aanzien van een bredere context, bijvoorbeeld wanneer een verbeterwens ook impact heeft op andere “componenten” binnen het “Common Ground” speelveld, (voorbeeld Beyond23).
+* De wijzigingstafel kijkt hoe zich het betreffende verzoek tot verzoeken op andere componenten verhoudt. Een beoordeling vanuit een overkoepelende wijzigingstafel kan dus gewenst zijn.
 
+De open formulieren wijzigingstafel beoordeeld verzoeken op basis van de volgende aspecten:
+- De mate waarin het verzoek de dienstverlening van de gemeenten verbetert;
+- De mate waarin het verzoek de bedrijfsvoering van de gemeenten verbetert;
+- De mate waarin het verzoek leidt tot meer gebruikerstevredenheid;
 
+* Deze drie aspecten samen bepalen de businessvalue van een wijzigingsverzoek. 
+* De businessvalue wordt door iedere vertegenwoordiger afzonderlijk bepaald door een cijfer tussen 1 en 9 op te geven. 
+* Na de individuele boordeling wordt een gemiddelde berekend. Dit is de definitieve businessvalue voor de Dimpact vereniging. Indien de gemiddelde businessvalue: 
 
+**businessvalue < 4** 
+- Het verzoek wordt deze direct afgewezen. De status gaat naar ‘afgehandeld’ met het betreffende resultaat, veelal ‘Niet opnemen’. In het commentaar wordt een korte toelichting vermeld waarom het verzoek is afgewezen. Op deze wijzigingsverzoeken vindt geen monitoring meer op plaats.
 
+**businessvalue = 5-6**
+- Het verzoek wordt naar de status ‘on hold’ gezet. Dit zijn verzoeken die wél van toegevoegde waarde zijn maar niet genoeg om prioriteit te krijgen. Deze items op de backlog wordt gebruikt wanneer bepaalde thema’s in brede zin verbeterd worden. Ook wordt periode de lijst nogmaals doorlopen het belang is veranderd. Op deze wijzigingsverzoeken vindt geen actieve monitoring meer op plaats
 
+**businessvalue > 7**
+- De status wordt op ‘beoordeeld’ gezet. Op deze wijzigingsverzoeken vindt actieve monitoring op plaats.
 
+* Tijdens de wijzigingstafelbijeenkomst worden beoordeelde wijzigingsverzoeken met een businessvalue van 6>  doorgezet naar de leverancier. Het bepalen van storypoints voor alle wijzigingsverzoeken kan beperkend zijn op de doorlooptijd.
+* Een afspraak kan zijn dat de leverancier altijd begint met de hoogst gewaarde wijzigingsverzoeken.  
+* Er zijn enkele uitzonderingen bij deze processtap. In de volgende gevallen wijkt de procedure af van bovenstaande toelichting:
 
+**De aanvraag is onvolledig of niet helder** - 
+* De status gaat naar ‘aanvulling vereist’ en wordt teruggeleid naar de aanvrager.
 
+**Er is een onverklaarbaar groot verschil tussen individuele beoordelingen** -
+* De status wordt op ‘bespreken’ gezet. De wijzigingsverzoek wordt besproken waarna deze opnieuw wordt beoordeeld.
 
+**Het verzoek past mogelijk niet binnen het strategisch- of beleidskader** -
+* De status wordt op ‘bespreken’ gezet. De wijzigingstafel beoordeelt of  het past binnen de gestelde kaders. Indien dit niet helder is wordt het voorgelegd aan de Dimpact strategiegroep.
 
+**Het verzoek is voor verbetering vatbaar c.q. andere oplossingen zijn meer voor de hand liggend;** -
+* De status wordt op ‘bespreken’ gezet. De wijzigingstafel past het voorstel aan of voert een nieuw voorstel op; 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**Het verzoek vereist mogelijk nader onderzoek.** -
+* De status wordt op ‘bespreken’ gezet. Na bespreking wordt het verzoek uitgezet bij een werkgroep of verantwoordelijke bij de Dimpact regieorganisatie met de status ‘aanvulling vereist’; 
 
